@@ -1,6 +1,1 @@
-git add file.txt
-git commit -m "Resolved merge conflict"<<<<<<< HEAD
 Hello from B
-=======
-Hello From A
->>>>>>> branch-A
