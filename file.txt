@@ -1,1 +1,9 @@
+HEAD
+ HEAD
 Hello from B
+
+Hello From A
+dd12df0 (change from A)
+
+Hello from B
+94b1d8a (Revert "Resolved merge conflict")
